@@ -31,14 +31,23 @@ Este proyecto implementa el backend para la aplicación **Tienda VIT**, desarrol
 Este módulo permite crear, actualizar, eliminar y listar productos desde el panel de administración.
 Cada producto puede contener una o varias imágenes, las cuales se almacenan en Supabase Storage mediante peticiones multipart/form-data.
 
-## 🧩 En Desarrollo
 ### 🛒 HU-006 — Gestión de Carrito (Cliente)
+El cliente registrado, necesita poder agregar, ver, modificar y eliminar productos en el carrito de compras para gestionar los artículos que desee comprar antes de confirmar el pedido
 
+### 📦 HU-007 — whatsApp
+Los clientes podrán elegir productos y confirmar su pedido con un botón de compra rápida. Al hacer clic en este botón, el sistema genera automáticamente un mensaje personalizado con los productos seleccionados y sus detalles. Luego, este mensaje se adjunta a un enlace de WhatsApp con el formato https://wa.me/?text= , el cual abre el chat del negocio con la información lista para enviar. De esta manera, el cliente puede confirmar su compra fácilmente, y el vendedor recibe todos los datos del pedido directamente por WhatsApp.
 
-### 🧾 HU-008 — Gestión de Compras (Administrador)
+### 🧾 HU-008 — Gestión de Compras y pedidos (Administrador)
+Como administrador, se necesita poder consultar, filtrar, actualizar y eliminar pedidos realizados por los clientes, para mantener el control de las órdenes de compra.
 
 ### 📦 HU-009 — Historial de Compras (Cliente)
+El cliente, necesita poder visualizar mi historial de compras realizadas y consultar los detalles de pedidos anteriores para tener un registro de transacciones anteriores.
 
+### 📦 HU-010 —  Inteligencia Artificial de Chatbot
+Permitir que se pueda formular preguntas sobre: Productos disponibles, envíos, horarios, pagos, datos de contacto y soporte
+
+### 📦 HU-011 — Filtrar productos
+Filtrar y buscar productos por parámetros (nombre, categoría, rango de precio, disponibilidad)
 
 Seguridad:
 Todas las rutas están protegidas con autenticación JWT y middleware requireAdmin, garantizando que solo los usuarios con rol administrador puedan realizar estas operacione
